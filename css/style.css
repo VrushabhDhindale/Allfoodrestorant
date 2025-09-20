@@ -1,0 +1,809 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: -2px 7px 48px -26px rgba(0, 0, 0, 0.65);
+}
+
+.navbar-elements {
+  display: none;
+}
+
+.hamburger {
+  font-size: xx-large;
+}
+
+.hamburger a {
+  color: black;
+}
+
+.hero-section {
+  background: url(../images/h1_hero.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-discription {
+  padding: 0 20px;
+}
+
+.highlight {
+  color: #FF5600;
+  text-transform: capitalize;
+  padding-top: 15px;
+  padding-bottom: 10px;
+}
+
+.hero-discription h1 {
+  font-size: large;
+  text-transform: capitalize;
+  padding-bottom: 20px;
+}
+
+.hero-discription p {
+  font-size: smaller;
+  padding-bottom: 20px;
+}
+
+.filledbtn {
+  background-color: #FF5600;
+  color: white;
+  text-transform: capitalize;
+  padding: 10px 15px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+
+.filledbtn:hover {
+  background-color: #9a2e06;
+  color: white;
+}
+
+.about-discription {
+  margin-top: 50px;
+  padding: 0 20px;
+}
+
+.about-discription h2 {
+  font-size: larger;
+  text-transform: capitalize;
+  padding-bottom: 20px;
+}
+
+.about-discription p {
+  font-size: smaller;
+  padding-bottom: 20px;
+}
+
+.about-card i {
+  font-size: 20px;
+}
+
+.about-card p {
+  font-size: 13px;
+}
+
+.about-card {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.about-image {
+  padding: 0 20px;
+}
+
+.image-box {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 400px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  transform: translateY(100%);
+  transition: transform 0.5s ease-in-out;
+}
+
+.image-box:hover .overlay {
+  transform: translateY(0%);
+}
+
+.overlay h3 {
+  font-size: 30px;
+}
+
+.price {
+  font-size: xx-large;
+  color: #FF5600;
+}
+
+.desc {
+  font-size: smaller;
+}
+
+.menu-discription {
+  padding: 50px 10px 50px 10px;
+  text-align: center;
+}
+
+.menu-discription p {
+  color: #FF5600;
+  text-transform: capitalize;
+  padding-bottom: 30px;
+}
+
+.menu-links {
+  display: flex;
+  justify-content: center;
+  /* gap: 4px; */
+  padding: 0;
+  margin: 20px 0;
+}
+
+.menu-links li {
+  position: relative;
+}
+
+.menu-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  padding: 8px 10px;
+  display: block;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* Active link with extra padding */
+.menu-links a.active {
+  background-color: #ff5400;
+  color: white !important;
+  padding: 5px 10px;
+  /* more padding for attractive look */
+  position: relative;
+  /* required for the arrow */
+}
+
+/* Arrow that follows the extra padding */
+.menu-links a.active::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  /* stays right under the box */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid #ff5400;
+}
+
+.aboutres-section {
+  padding: 0 20px;
+  margin-top: 50px;
+}
+
+.aboutres-disc h2 {
+  font-size: larger;
+  font-weight: 600;
+  padding: 30px 0 40px;
+}
+
+.aboutres-disc p {
+  padding: 20px 0 20px;
+}
+
+.learnbtn {
+  padding: 10px 30px;
+  border: 2px solid #ff5400;
+  color: black;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.learnbtn:hover {
+  /* transition: #ff5400 0.5s ease-in-out; */
+  background-color: #ff5400;
+  color: white;
+}
+
+.booktable-section {
+  background: url(../images/section_bg04.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  margin-top: 50px;
+}
+
+.formcontainercenter {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.booktable-div {
+  text-align: center;
+}
+
+.booktable-div p {
+  padding-top: 40px;
+  font-size: 15px;
+}
+
+.booktable-div h2 {
+  text-transform: capitalize;
+  font-weight: 600;
+  font-size: 30px;
+}
+
+.booktable-section {
+  margin-top: 40px;
+}
+
+.form-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  width: 320px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  gap: 10px;
+  color: gray;
+}
+
+.input-box i {
+  font-size: 18px;
+  color: gray;
+}
+
+.input-box select,
+.input-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+  color: gray;
+}
+
+.btn {
+  background: #ff4500;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 30px;
+}
+
+.btn:hover {
+  background: #e63e00;
+}
+
+.ourservices-section {
+  text-align: center;
+  margin: 0 20px;
+}
+
+.ourservices-card {
+  text-align: center;
+  margin-top: 90px;
+  border-radius: 5px;
+  padding: 20px;
+  box-shadow: 5px 42px 104px -36px rgba(0, 0, 0, 0.75);
+}
+
+.ourservices-card i {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.ourservices-card h3 {
+  font-size: larger;
+  text-transform: capitalize;
+  padding: 20px 0;
+  font-weight: 600;
+}
+
+.ourservices-card p {
+  color: gray;
+}
+
+.aboutour-section {
+  background: url(../images/section_bg03.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  margin-top: 80px;
+}
+
+.aboutour-div {
+  padding: 0 20px;
+}
+
+.aboutour-div h2 {
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.aboutour-div p {
+  padding: 20px 0;
+}
+
+.aboutform input {
+  padding: 20px 60px;
+  border: none;
+}
+
+.aboutform button {
+  margin-top: 10px 20px;
+  padding: 15px 112px;
+  background-color: #ff4500;
+  border: none;
+  color: white;
+  font-size: medium;
+  text-transform: capitalize;
+}
+
+.ournew-section {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.newblog-div {
+  padding: 0 20px;
+}
+
+.newblog-div h2 {
+  text-transform: capitalize;
+  padding: 30px 0;
+  font-weight: 600;
+}
+
+.blogpost {
+  position: relative;
+  width: 100%;
+  /* overflow: hidden; */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: 90px 0;
+}
+
+.blogpost img {
+  width: 100%;
+  display: block;
+}
+
+.blog-dis {
+  position: absolute;
+  bottom: -50px;
+  right: 0;
+  width: 90%;
+  border-radius: 5px;
+  background-color: #ff4500;
+  color: #ddd;
+  padding: 15px;
+  text-align: left;
+}
+
+.blog-dis:hover {
+  background-color: white;
+  color: #ff4500;
+}
+
+footer {
+  background: url(../images/section_bg02.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 20px;
+}
+
+.logo {
+  padding: 30px 0;
+}
+
+.footer-title {
+  color: white;
+  padding: 30px 0;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.footer-list a {
+  color: gray;
+  line-height: 30px;
+}
+
+.footer-list a:hover {
+  color: #ff5400;
+}
+
+.instagramfeed-images img {
+  width: 33%;
+}
+
+.instagramfeed-images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-socialLinks {
+  display: flex;
+  color: white;
+  padding: 30px 0;
+}
+
+.footerSocial-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footerSocial-link a {
+  color: gray;
+}
+
+@media (min-width: 768px) {
+  .hero-discription {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .hero-discription .highlight {
+    font-size: 15px;
+  }
+
+  .hero-discription h1 {
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 40px;
+    width: 70%;
+  }
+
+  .hero-discription .hero-p {
+    font-size: 18px;
+    width: 60%;
+    padding-bottom: 30px;
+  }
+
+  .about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+  }
+
+  .about-discription {
+    width: 70%;
+  }
+
+  .about-discription h2 {
+    font-size: 30px;
+  }
+
+  .about-discription p {
+    font-size: medium;
+    width: 80%;
+  }
+
+  .about-logo {
+    text-align: left;
+  }
+
+  .about-card {
+    text-align: center;
+  }
+
+  .about-card i {
+    font-size: 30px;
+  }
+
+  .menu-discription h2 {
+    font-size: 50px;
+    font-weight: 600;
+    text-transform: capitalize;
+    width: 70%;
+    margin: 0 auto;
+    padding-bottom: 40px;
+  }
+
+  .menu-links {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .image-box1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .image-box2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .aboutres-image img {
+    padding: 90px;
+    width: 100%;
+    height: 50%;
+  }
+
+  .aboutres-disc .highlight {
+    font-size: large;
+  }
+
+  .aboutres-disc h2 {
+    font-size: 50px;
+    width: 80%;
+  }
+
+  .aboutres-disc p {
+    width: 90%;
+  }
+
+  .booktable-div .highlight {
+    font-size: medium;
+  }
+
+  .booktable-div h2 {
+    font-size: 30px;
+    /* default (mobile first) */
+    text-transform: capitalize;
+    font-weight: 600;
+  }
+
+  .form-container {
+    width: 100%;
+  }
+
+  .form {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+  }
+
+  .form button {
+    margin-top: 20px;
+  }
+
+  .booktable-div h2 {
+    font-size: 5vw;
+    text-transform: capitalize;
+    font-weight: 600;
+  }
+
+  .outservices-disc h2 {
+    font-size: 50px;
+    font-weight: 500;
+    text-transform: capitalize;
+  }
+
+  .ourservices-cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .ourservices-card {
+    box-shadow: 0px 0px 14px 2px rgba(0, 0, 0, 0.75);
+    margin: 60px 10px;
+
+  }
+
+  .aboutour-section {
+    display: flex;
+    justify-content: flex-end;
+    /* push text to right */
+    align-items: center;
+    min-height: 500px;
+    /* optional: match height */
+  }
+
+  .aboutour-div {
+    max-width: 500px;
+    /* keep text neat */
+  }
+
+  .blogpostcards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .aboutlinks {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .newblog-div h2 {
+    font-size: 50px;
+    text-transform: capitalize;
+  }
+}
+
+@media (min-width: 1024px) {
+
+  .filledbtn{
+    padding: 15px 25px;
+  }
+  .hamburger {
+    display: none;
+  }
+
+  .navbar-elements {
+    display: block;
+  }
+
+  .navbar-elements ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 0 20px;
+    text-transform: capitalize;
+  }
+
+  .navbar-elements a {
+    color: black;
+    transition: 0.6 ease-in-out;
+  }
+
+  .navbar-elements a:hover {
+    color: #ff4500;
+  }
+  
+  .hero-discription{
+    padding: 30px 50px;
+  }
+
+  .hero-discription h1{
+    font-size: 55px;
+    width: 70%;
+  }
+
+  .hero-p{
+    width: 50%;
+  }
+
+  .orderbtn {
+    padding: 20px 50px;
+    border: 2px solid #ff4500;
+    border-radius: 5px;
+    color: gray;
+
+    transition: 0.4s ease-out;
+  }
+
+  .orderbtn:hover {
+    background-color: #e63e00;
+  }
+
+  .aboutres-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .aboutres-disc {
+    width: 60%;
+  }
+
+  .aboutres-image img {
+    width: 100%;
+  }
+
+  .aboutres-disc .highlight {
+    margin-bottom: -30px;
+  }
+
+  .aboutres-disc h2 {
+    font-size: larger;
+    margin-bottom: -30px;
+  }
+
+  .aboutres-disc p {
+    margin-bottom: -30px;
+  }
+
+  .about-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: -30px;
+  }
+
+  /* .about-section{
+    padding: 30px;
+  } */
+  .ourservices-card {
+    box-shadow: 0px 0px 29px -8px rgba(0, 0, 0, 0.55);
+  }
+
+}
+
+@media (min-width: 1200px) {
+  .about-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 20px;
+  }
+}
+@media (min-width: 1440px) {
+  .hero-discription{
+    padding: 120px 60px;
+  }
+}
